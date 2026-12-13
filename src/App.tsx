@@ -1,5 +1,5 @@
 import { AlertTriangle, CheckCircle2, Loader2, X } from 'lucide-react';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react'; 
 import { APP_CONFIG } from './config/appConfig.js';
 import { CustomerForm } from './components/CustomerForm';
 import { CustomerTypeSelector } from './components/CustomerTypeSelector';
